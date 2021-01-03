@@ -7,7 +7,7 @@
 | ----- | ---- | ---- | ---- |
 | 아포니머스 채팅 조회 | 채팅창| /chat/:day/:chatId| GET |
 | 사용자 대답 입력 | 채팅창 | | POST | 
-| 채팅창 선택지 종류, 내용 조회 | 채팅창 | /choice/:day/:choiceId| GET |
+| 대화창 선택지 상세 조회 성공 | 채팅창 | /choice/:day/:choiceId| GET |
 | 소셜 로그인 | 홈뷰| | POST |
 | 편지 보내기 | | | POST |
 | 편지 받기 | | | GET |
