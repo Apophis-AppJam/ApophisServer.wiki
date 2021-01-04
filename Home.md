@@ -1,5 +1,5 @@
 
-### BaseURL: 
+### BaseURL: http://52.78.210.107:3000
 *jwt: 우선 sehwa, suzie로 사용자 식별 테스팅 가능!
 \
 *chatDetailsIdx: 아포니머스 각 채팅에 대한 고유 아이디
