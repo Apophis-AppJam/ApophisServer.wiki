@@ -9,7 +9,7 @@
 **📌 아래 담당자에게 문의 주세요**
 
 **메인 기능**
-| Method | 기능 | 담당자 | 뷰 | URL  |
+| Method | 뷰 | 기능 | 담당자 | URL  |
 | ----- | ---- | ---- | ---- | ---- |
 | GET | 채팅창 |[아포니머스 채팅 조회](https://github.com/Apophis-AppJam/ApophisServer/wiki/%5B%EC%B1%84%ED%8C%85%5D-%EC%95%84%ED%8F%AC%EB%8B%88%EB%A8%B8%EC%8A%A4-%EC%B1%84%ED%8C%85-%EC%A1%B0%ED%9A%8C) | 이수진 | /chat/:chatDetailsIdx| 
 | POST | 채팅창 |[사용자 대답 입력](https://github.com/Apophis-AppJam/ApophisServer/wiki/%5B%EC%B1%84%ED%8C%85%5D-%EC%B1%84%ED%8C%85%EC%97%90-%EB%8C%80%ED%95%9C-%EC%9D%91%EB%8B%B5) | 이수진 | /reply/:chatDetailsIdx/:replyNum| 
