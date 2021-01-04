@@ -6,14 +6,15 @@
 \
 `해당 아이디는 서버 측에서 피그마에 말풍선별로 레이블링 해둘 예정`
 
+아래 담당자에게 문의 주세요
 
 **메인 기능**
-| 기능| 뷰| URL  | Method |
-| ----- | ---- | ---- | ---- |
-| [아포니머스 채팅 조회](https://github.com/Apophis-AppJam/ApophisServer/wiki/%5B%EC%B1%84%ED%8C%85%5D-%EC%95%84%ED%8F%AC%EB%8B%88%EB%A8%B8%EC%8A%A4-%EC%B1%84%ED%8C%85-%EC%A1%B0%ED%9A%8C) | 채팅창| /chat/:chatDetailsIdx| GET |
-| [사용자 대답 입력](https://github.com/Apophis-AppJam/ApophisServer/wiki/%5B%EC%B1%84%ED%8C%85%5D-%EC%B1%84%ED%8C%85%EC%97%90-%EB%8C%80%ED%95%9C-%EC%9D%91%EB%8B%B5) | 채팅창 | /reply/:chatDetailsIdx/:replyNum| POST | 
-| [대화창 선택지 상세 조회](https://github.com/Apophis-AppJam/ApophisServer/wiki/%5B%EC%B1%84%ED%8C%85%5D-%EB%8C%80%ED%99%94%EC%B0%BD-%EC%84%A0%ED%83%9D%EC%A7%80-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C) | 채팅창 | /choice/:chatDetailsIdx| GET |
-| [아포니머스와 사용자의 일차별 채팅 전체 조회](https://github.com/Apophis-AppJam/ApophisServer/wiki/%5B%EC%B1%84%ED%8C%85%5D-%EC%95%84%ED%8F%AC%EB%8B%88%EB%A8%B8%EC%8A%A4%EC%99%80-%EC%82%AC%EC%9A%A9%EC%9E%90%EC%9D%98-%EC%9D%BC%EC%B0%A8%EB%B3%84-%EC%B1%84%ED%8C%85-%EC%A0%84%EC%B2%B4-%EC%A1%B0%ED%9A%8C) | 홈뷰?| /chat/day/:day | GET |
+| 기능| 뷰| URL  | Method | 담당자 |
+| ----- | ---- | ---- | ---- | ---- |
+| [아포니머스 채팅 조회](https://github.com/Apophis-AppJam/ApophisServer/wiki/%5B%EC%B1%84%ED%8C%85%5D-%EC%95%84%ED%8F%AC%EB%8B%88%EB%A8%B8%EC%8A%A4-%EC%B1%84%ED%8C%85-%EC%A1%B0%ED%9A%8C) | 채팅창| /chat/:chatDetailsIdx| GET | 이수진 |
+| [사용자 대답 입력](https://github.com/Apophis-AppJam/ApophisServer/wiki/%5B%EC%B1%84%ED%8C%85%5D-%EC%B1%84%ED%8C%85%EC%97%90-%EB%8C%80%ED%95%9C-%EC%9D%91%EB%8B%B5) | 채팅창 | /reply/:chatDetailsIdx/:replyNum| POST |  이수진 |
+| [대화창 선택지 상세 조회](https://github.com/Apophis-AppJam/ApophisServer/wiki/%5B%EC%B1%84%ED%8C%85%5D-%EB%8C%80%ED%99%94%EC%B0%BD-%EC%84%A0%ED%83%9D%EC%A7%80-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C) | 채팅창 | /choice/:chatDetailsIdx| GET | 류세화 |
+| [아포니머스와 사용자의 일차별 채팅 전체 조회](https://github.com/Apophis-AppJam/ApophisServer/wiki/%5B%EC%B1%84%ED%8C%85%5D-%EC%95%84%ED%8F%AC%EB%8B%88%EB%A8%B8%EC%8A%A4%EC%99%80-%EC%82%AC%EC%9A%A9%EC%9E%90%EC%9D%98-%EC%9D%BC%EC%B0%A8%EB%B3%84-%EC%B1%84%ED%8C%85-%EC%A0%84%EC%B2%B4-%EC%A1%B0%ED%9A%8C) | 홈뷰?| /chat/day/:day | GET | 류세화 |
 | 소셜 로그인 | | | POST |
 | 편지 보내기 | | | POST |
 | 편지 받기 | | | GET |
