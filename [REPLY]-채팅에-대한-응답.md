@@ -16,6 +16,10 @@
     "jwt":"suzie"
 }
 ```
+<br>
+<br>
+<br>
+
 # /reply/:chatDetailsIdx/0
 
 ## ↗️ Request Body
@@ -40,6 +44,10 @@ form-data
     "message": "이미지 포함된 답변 추가 완료"
 }
 ```
+<br>
+<br>
+<br>
+
 # /reply/:chatDetailsIdx/1
 
 ## ↗️ Request Body
@@ -64,6 +72,9 @@ form-data
     "message": "답변 추가 완료"
 }
 ```
+<br>
+<br>
+<br>
 
 # /reply/:chatDetailsIdx/3
 
