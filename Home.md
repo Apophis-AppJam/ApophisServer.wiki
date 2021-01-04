@@ -1,10 +1,11 @@
 
 ### BaseURL: 
-
+*jwt: 우선 sehwa, suzie로 사용자 식별 테스팅 가능!
+\
 *chatDetailsIdx: 아포니머스 각 채팅에 대한 고유 아이디
 \
 `해당 아이디는 서버 측에서 피그마에 말풍선별로 레이블링 해둘 예정`
-*jwt: 우선 sehwa, suzie로 사용자 식별 테스팅 가능!
+
 
 **메인 기능**
 | 기능| 뷰| URL  | Method |
