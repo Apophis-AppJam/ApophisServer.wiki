@@ -1,10 +1,16 @@
 
-### BaseURL: http://52.78.210.107:3000
-*jwt: 우선 sehwa, suzie로 사용자 식별 테스팅 가능!
-\
-*chatDetailsIdx: 아포니머스 각 채팅에 대한 고유 아이디
-\
-`해당 아이디는 서버 측에서 피그마에 말풍선별로 레이블링 해둘 예정`
+### BaseURL: http://52.78.210.107:3000 
+<br>
+
+> *jwt: 로그인 후 생성된 accessToken으로 사용하면 됨! 각 명세서에도 예시로 넣어놓은 jwt 사용 가능
+> \
+> *chatDetailsIdx: 아포니머스 각 채팅에 대한 고유 아이디
+> \
+> chatDetailsIdx 아이디와 정리된 스크립트 참고: [엑셀 스프레드시트](https://docs.google.com/spreadsheets/d/1Aj73GFig_L8p8d5klhRsaB1wwnGyeEm1HnMWl2IU0hk/edit#gid=311217653)
+
+
+
+***
 
 **📌 아래 담당자에게 문의 주세요**
 
@@ -27,9 +33,4 @@
 
 
 
-**1일차**
-| 기능| 뷰| URL  | Method |
-| ----- | ---- | ---- | ---- |
-|  | | | |
-|  | | | |
 
