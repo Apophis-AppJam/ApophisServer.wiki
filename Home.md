@@ -14,7 +14,8 @@
 
 **📌 아래 담당자에게 문의 주세요**
 
-### 채팅에서 REPLY /reply/:chatDetailsIdx/:replyNum 임!!을 잊지말기 제발제발 replyNum 가져다 넣어주세요!!!!!!!!
+### 채팅에서 REPLY /reply/:chatDetailsIdx/:replyNum 임!!
+### 잊지말기 제발제발 replyNum 가져다 넣어주세요!!!!!!!!
 **채팅**
 | Method | 뷰 | 기능 | 담당자 | URL  |
 | ----- | ---- | ---- | ---- | ---- |
