@@ -7,6 +7,8 @@
 > *chatDetailsIdx: 아포니머스 각 채팅에 대한 고유 아이디
 > \
 > chatDetailsIdx 아이디와 정리된 스크립트 참고: [엑셀 스프레드시트](https://docs.google.com/spreadsheets/d/1Aj73GFig_L8p8d5klhRsaB1wwnGyeEm1HnMWl2IU0hk/edit#gid=311217653)
+> \
+> 채팅: REPLY /reply/:chatDetailsIdx/:replyNum에서 replyNum은 아포니머스 채팅 조회에서 넘어오는 replyNum입니다
 
 
 
@@ -14,7 +16,6 @@
 
 **📌 아래 담당자에게 문의 주세요**
 
-### 채팅에서 REPLY /reply/:chatDetailsIdx/:replyNum 임!!
 
 **채팅**
 | Method | 뷰 | 기능 | 담당자 | URL  |
@@ -41,12 +42,12 @@
 | Method | 뷰 | 기능 | 담당자 | URL  |
 | ----- | ---- | ---- | ---- | ---- |
 | GET | 홈뷰 | [아포니머스와 사용자의 일차별 채팅 전체 조회](https://github.com/Apophis-AppJam/ApophisServer/wiki/%5B%EC%B1%84%ED%8C%85%5D-%EC%95%84%ED%8F%AC%EB%8B%88%EB%A8%B8%EC%8A%A4%EC%99%80-%EC%82%AC%EC%9A%A9%EC%9E%90%EC%9D%98-%EC%9D%BC%EC%B0%A8%EB%B3%84-%EC%B1%84%ED%8C%85-%EC%A0%84%EC%B2%B4-%EC%A1%B0%ED%9A%8C) | 류세화 | /chat/day/:day |
-| POST |메인뷰| 편지 보내기 |
-| GET |메인뷰| 편지 받기 | 
-| POST |메인뷰| 버킷리스트 입력 | 
-| GET |메인뷰| 버킷리스트 조회 | 
-| PUT |메인뷰| 버킷리스트 수정 | 
-| DELETE |메인뷰| 버킷리스트 삭제 | 
+| POST |메인뷰| 편지 보내기 | 류세화 | /letter |
+| GET |메인뷰| [편지 받기](https://github.com/Apophis-AppJam/ApophisServer/wiki/%5B%EB%A9%94%EC%9D%B8%5D-%ED%8E%B8%EC%A7%80-%EB%B0%9B%EA%B8%B0) | 류세화 | /letter |
+| POST |메인뷰| 버킷리스트 입력 | 이수진 | /|
+| GET |메인뷰| 버킷리스트 조회 | 이수진 | /|
+| PUT |메인뷰| 버킷리스트 수정 | 이수진 | /|
+| DELETE |메인뷰| 버킷리스트 삭제 | 류세화 | /|
 
 
 
