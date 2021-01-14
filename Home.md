@@ -48,8 +48,8 @@
 | POST |메인뷰| [편지 쓰기](https://github.com/Apophis-AppJam/ApophisServer/wiki/%5B%EB%A9%94%EC%9D%B8%5D-%ED%8E%B8%EC%A7%80-%EC%93%B0%EA%B8%B0) | 류세화 | /letter |
 | GET |메인뷰| [새 편지 받기](https://github.com/Apophis-AppJam/ApophisServer/wiki/%5B%EB%A9%94%EC%9D%B8%5D-%ED%8E%B8%EC%A7%80-%EB%B0%9B%EA%B8%B0) | 류세화 | /letter/new |
 | GET |메인뷰| [받은 편지 조회]() | 류세화 | /letter/view |
-| POST |메인뷰| [버킷리스트 입력](https://github.com/Apophis-AppJam/ApophisServer/wiki/%5B%EB%A9%94%EC%9D%B8%5D-%EB%B2%84%ED%82%B7%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%9E%85%EB%A0%A5) | 이수진 | /|
-| GET |메인뷰| [버킷리스트 조회](https://github.com/Apophis-AppJam/ApophisServer/wiki/%5B%EB%A9%94%EC%9D%B8%5D-%EB%B2%84%ED%82%B7%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C) | 이수진 | /|
+| POST |메인뷰| [버킷리스트 입력](https://github.com/Apophis-AppJam/ApophisServer/wiki/%5B%EB%A9%94%EC%9D%B8%5D-%EB%B2%84%ED%82%B7%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%9E%85%EB%A0%A5) | 이수진 | /bucket|
+| GET |메인뷰| [버킷리스트 조회](https://github.com/Apophis-AppJam/ApophisServer/wiki/%5B%EB%A9%94%EC%9D%B8%5D-%EB%B2%84%ED%82%B7%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C) | 이수진 | /bucket|
 | PUT |메인뷰| 버킷리스트 수정 | 이수진 | /|
 | DELETE |메인뷰| 버킷리스트 삭제 | 류세화 | /|
 
