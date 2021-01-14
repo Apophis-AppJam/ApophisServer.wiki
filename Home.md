@@ -8,7 +8,8 @@
 > \
 > chatDetailsIdx 아이디와 정리된 스크립트 참고: [엑셀 스프레드시트](https://docs.google.com/spreadsheets/d/1Aj73GFig_L8p8d5klhRsaB1wwnGyeEm1HnMWl2IU0hk/edit#gid=311217653)
 > \
-> 채팅: REPLY /reply/:chatDetailsIdx/:replyNum에서 replyNum은 아포니머스 채팅 조회에서 넘어오는 replyNum입니다
+> *replyNum: 아포니머스 채팅 조회에서 리턴 바디로 넘어오는 replyNum
+> 채팅: REPLY /reply/:chatDetailsIdx/:replyNum에서 해당 replyNum을 넣으셔야 합니다!
 
 
 
