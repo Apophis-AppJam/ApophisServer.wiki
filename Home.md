@@ -33,7 +33,7 @@
 
 <br>
 
-|**유저**|
+| 유저 |
 | Method | 뷰 | 기능 | 담당자 | URL  |
 | ----- | ---- | ---- | ---- | ---- |
 | POST |로그인뷰| [소셜 로그인 (애플, 카카오, 구글)](https://github.com/Apophis-AppJam/ApophisServer/wiki/%5B%EB%A1%9C%EA%B7%B8%EC%9D%B8%5D-%EC%86%8C%EC%85%9C%EB%A1%9C%EA%B7%B8%EC%9D%B8)| 이수진 |/user/login |
