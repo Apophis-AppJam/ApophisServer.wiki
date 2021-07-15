@@ -7,13 +7,18 @@
 > *chatDetailsIdx: 아포니머스 각 채팅에 대한 고유 아이디
 > \
 > chatDetailsIdx 아이디와 정리된 스크립트 참고: [엑셀 스프레드시트](https://docs.google.com/spreadsheets/d/1Nlm8H5-LHWgwUg_waXwTQj49y5D5WrZTwr_7qD44UEA/edit#gid=984867763)
-> \
 
 
 ***
+**릴리즈용 API (7/15 update)**
+**채팅**
+| Method | 기능 | 담당자 | URL  |
+| ----- | ---- | ---- | ---- |
+| GET | [아포니머스 채팅 조회](https://github.com/Apophis-AppJam/ApophisServer/wiki/%5B%EC%B1%84%ED%8C%85%5D-%EC%95%84%ED%8F%AC%EB%8B%88%EB%A8%B8%EC%8A%A4-%EC%B1%84%ED%8C%85-%EC%A1%B0%ED%9A%8C) | 류세화 | /chat/:chatDetailsIdx| 
+| POST | [사용자 대답 입력 (문장 한 개)](https://github.com/Apophis-AppJam/ApophisServer/wiki/%5B%EC%B1%84%ED%8C%85%5D--%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%8C%80%EB%8B%B5-%EC%9E%85%EB%A0%A5-(%EB%AC%B8%EC%9E%A5-%ED%95%9C-%EA%B0%9C)) | 이수진 | /reply/:chatDetailsIdx/1|
 
+<br/>
 **📌 아래 담당자에게 문의 주세요**
-
 
 **채팅**
 | Method | 기능 | 담당자 | URL  |
