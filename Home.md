@@ -6,12 +6,8 @@
 > \
 > *chatDetailsIdx: 아포니머스 각 채팅에 대한 고유 아이디
 > \
-> chatDetailsIdx 아이디와 정리된 스크립트 참고: [엑셀 스프레드시트](https://docs.google.com/spreadsheets/d/1Aj73GFig_L8p8d5klhRsaB1wwnGyeEm1HnMWl2IU0hk/edit#gid=311217653)
+> chatDetailsIdx 아이디와 정리된 스크립트 참고: [엑셀 스프레드시트](https://docs.google.com/spreadsheets/d/1Nlm8H5-LHWgwUg_waXwTQj49y5D5WrZTwr_7qD44UEA/edit#gid=984867763)
 > \
-> *replyNum: 아포니머스 채팅 조회에서 리턴 바디로 넘어오는 replyNum
->\
-> 채팅: REPLY /reply/:chatDetailsIdx/:replyNum에서 해당 replyNum을 넣으셔야 합니다!
-
 
 
 ***
